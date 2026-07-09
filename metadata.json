@@ -1,0 +1,6 @@
+{
+  "name": "Aprende Inglés",
+  "description": "Aplicación diaria para aprender inglés personalizado por área de ocupación, con vocabulario profesional, verbos en tres formas, quizzes, TTS, sistema de gamificación y widgets interactivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

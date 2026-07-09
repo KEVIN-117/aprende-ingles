@@ -1,0 +1,13 @@
+/build
+/release
+/debug
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.keystore
+!debug.keystore
+google-services.json
+../seeder-node/
+seeder-node/

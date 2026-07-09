@@ -1,0 +1,708 @@
+{
+    "linking_words": [
+        {
+            "english": "However",
+            "spanish": "Sin embargo",
+            "exampleEnglish": "I don't like coffee. However, I enjoy tea.",
+            "exampleSpanish": "No me gusta el café. Sin embargo, disfruto el té.",
+            "pronunciation": "/hɑːˈɛvər/",
+            "type": "conjunction"
+        },
+        {
+            "english": "Furthermore",
+            "spanish": "Además",
+            "exampleEnglish": "The proposal is cost-effective. Furthermore, it can be implemented quickly.",
+            "exampleSpanish": "La propuesta es rentable. Además, puede implementarse rápidamente.",
+            "pronunciation": "/fér-der-mór/",
+            "type": "addition"
+        },
+        {
+            "english": "However",
+            "spanish": "Sin embargo",
+            "exampleEnglish": "The project is challenging. However, the team is well prepared.",
+            "exampleSpanish": "El proyecto es desafiante. Sin embargo, el equipo está bien preparado.",
+            "pronunciation": "/hau-É-ver/",
+            "type": "contrast"
+        },
+        {
+            "english": "Therefore",
+            "spanish": "Por lo tanto",
+            "exampleEnglish": "The data was incomplete. Therefore, we postponed the decision.",
+            "exampleSpanish": "Los datos estaban incompletos. Por lo tanto, pospusimos la decisión.",
+            "pronunciation": "/dér-for/",
+            "type": "cause-effect"
+        },
+        {
+            "english": "Meanwhile",
+            "spanish": "Mientras tanto",
+            "exampleEnglish": "The manager reviewed the report. Meanwhile, the team prepared the presentation.",
+            "exampleSpanish": "El gerente revisó el informe. Mientras tanto, el equipo preparó la presentación.",
+            "pronunciation": "/mín-jü-uáil/",
+            "type": "time"
+        },
+        {
+            "english": "In conclusion",
+            "spanish": "En conclusión",
+            "exampleEnglish": "In conclusion, continuous learning is essential for professional growth.",
+            "exampleSpanish": "En conclusión, el aprendizaje continuo es esencial para el crecimiento profesional.",
+            "pronunciation": "/in con-KLÚ-shon/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Furthermore",
+            "spanish": "Además",
+            "exampleEnglish": "The project is on schedule. Furthermore, we are under budget.",
+            "exampleSpanish": "El proyecto está en cronograma. Además, estamos por debajo del presupuesto.",
+            "pronunciation": "/fɜːrðərmɔːr/",
+            "type": "addition"
+        },
+        {
+            "english": "Nevertheless",
+            "spanish": "No obstante",
+            "exampleEnglish": "The market is competitive. Nevertheless, our sales increased.",
+            "exampleSpanish": "El mercado es competitivo. No obstante, nuestras ventas aumentaron.",
+            "pronunciation": "/nevərðəles/",
+            "type": "contrast"
+        },
+        {
+            "english": "Therefore",
+            "spanish": "Por lo tanto",
+            "exampleEnglish": "We need to cut costs. Therefore, some projects will be paused.",
+            "exampleSpanish": "Necesitamos reducir costos. Por lo tanto, algunos proyectos se pausarán.",
+            "pronunciation": "/ðerfɔːr/",
+            "type": "cause-effect"
+        },
+        {
+            "english": "Meanwhile",
+            "spanish": "Mientras tanto",
+            "exampleEnglish": "The team is coding. Meanwhile, the designer is testing the interface.",
+            "exampleSpanish": "El equipo está programando. Mientras tanto, el diseñador está probando la interfaz.",
+            "pronunciation": "/miːnwaɪl/",
+            "type": "time"
+        },
+        {
+            "english": "Consequently",
+            "spanish": "En consecuencia",
+            "exampleEnglish": "He missed the meeting. Consequently, he did not get the updates.",
+            "exampleSpanish": "Él faltó a la reunión. En consecuencia, no recibió las actualizaciones.",
+            "pronunciation": "/kɒnsɪkwəntli/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Furthermore",
+            "spanish": "Además",
+            "exampleEnglish": "The project is on schedule. Furthermore, we have exceeded our initial goals.",
+            "exampleSpanish": "El proyecto está a tiempo. Además, hemos superado nuestros objetivos iniciales.",
+            "pronunciation": "/ˈfɜːrðərmɔːr/",
+            "type": "addition"
+        },
+        {
+            "english": "However",
+            "spanish": "Sin embargo",
+            "exampleEnglish": "The meeting went well. However, some issues remain unresolved.",
+            "exampleSpanish": "La reunión fue bien. Sin embargo, algunos problemas siguen sin resolverse.",
+            "pronunciation": "/haʊˈɛvər/",
+            "type": "contrast"
+        },
+        {
+            "english": "Therefore",
+            "spanish": "Por lo tanto",
+            "exampleEnglish": "Sales have increased significantly. Therefore, we will expand the team.",
+            "exampleSpanish": "Las ventas han aumentado significativamente. Por lo tanto, expandiremos el equipo.",
+            "pronunciation": "/ˈðɛərfɔːr/",
+            "type": "cause-effect"
+        },
+        {
+            "english": "Meanwhile",
+            "spanish": "Mientras tanto",
+            "exampleEnglish": "The team is preparing the report. Meanwhile, I will review the data.",
+            "exampleSpanish": "El equipo está preparando el informe. Mientras tanto, revisaré los datos.",
+            "pronunciation": "/ˈmiːnwaɪl/",
+            "type": "time"
+        },
+        {
+            "english": "In conclusion",
+            "spanish": "En conclusión",
+            "exampleEnglish": "We have analyzed all options. In conclusion, the best choice is to proceed.",
+            "exampleSpanish": "Hemos analizado todas las opciones. En conclusión, la mejor elección es avanzar.",
+            "pronunciation": "/ɪn kənˈkluːʒən/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Additionally",
+            "spanish": "Además",
+            "exampleEnglish": "Additionally, the report includes a financial analysis.",
+            "exampleSpanish": "Además, el informe incluye un análisis financiero.",
+            "pronunciation": "/a-DI-sho-na-li/",
+            "type": "addition"
+        },
+        {
+            "english": "Moreover",
+            "spanish": "Además",
+            "exampleEnglish": "Moreover, customer satisfaction increased this year.",
+            "exampleSpanish": "Además, la satisfacción del cliente aumentó este año.",
+            "pronunciation": "/mor-ÓU-ver/",
+            "type": "addition"
+        },
+        {
+            "english": "Besides",
+            "spanish": "Además",
+            "exampleEnglish": "Besides, we already have enough resources.",
+            "exampleSpanish": "Además, ya tenemos suficientes recursos.",
+            "pronunciation": "/bi-SÁIDS/",
+            "type": "addition"
+        },
+        {
+            "english": "In addition",
+            "spanish": "Además",
+            "exampleEnglish": "In addition, the software is easy to maintain.",
+            "exampleSpanish": "Además, el software es fácil de mantener.",
+            "pronunciation": "/in a-DI-shon/",
+            "type": "addition"
+        },
+        {
+            "english": "As well as",
+            "spanish": "Así como",
+            "exampleEnglish": "The course covers theory as well as practice.",
+            "exampleSpanish": "El curso cubre teoría así como práctica.",
+            "pronunciation": "/az uel az/",
+            "type": "addition"
+        },
+        {
+            "english": "Not only... but also",
+            "spanish": "No solo... sino también",
+            "exampleEnglish": "She is not only talented but also hardworking.",
+            "exampleSpanish": "Ella no solo es talentosa sino también trabajadora.",
+            "pronunciation": "/not ÓUN-li... bat ÓL-so/",
+            "type": "addition"
+        },
+        {
+            "english": "Likewise",
+            "spanish": "Del mismo modo",
+            "exampleEnglish": "The sales team improved. Likewise, customer support became faster.",
+            "exampleSpanish": "El equipo de ventas mejoró. Del mismo modo, el soporte al cliente fue más rápido.",
+            "pronunciation": "/LÁIK-waiz/",
+            "type": "addition"
+        },
+        {
+            "english": "Similarly",
+            "spanish": "De manera similar",
+            "exampleEnglish": "Similarly, small companies can benefit from automation.",
+            "exampleSpanish": "De manera similar, las pequeñas empresas pueden beneficiarse de la automatización.",
+            "pronunciation": "/SÍ-mi-lar-li/",
+            "type": "comparison"
+        },
+        {
+            "english": "In the same way",
+            "spanish": "De la misma manera",
+            "exampleEnglish": "In the same way, teachers can use this method.",
+            "exampleSpanish": "De la misma manera, los profesores pueden usar este método.",
+            "pronunciation": "/in de seim uei/",
+            "type": "comparison"
+        },
+        {
+            "english": "Likewise",
+            "spanish": "Igualmente",
+            "exampleEnglish": "Likewise, remote workers need good communication.",
+            "exampleSpanish": "Igualmente, los trabajadores remotos necesitan buena comunicación.",
+            "pronunciation": "/LÁIK-waiz/",
+            "type": "comparison"
+        },
+        {
+            "english": "However",
+            "spanish": "Sin embargo",
+            "exampleEnglish": "However, the results were different.",
+            "exampleSpanish": "Sin embargo, los resultados fueron diferentes.",
+            "pronunciation": "/hau-É-ver/",
+            "type": "contrast"
+        },
+        {
+            "english": "Nevertheless",
+            "spanish": "No obstante",
+            "exampleEnglish": "Nevertheless, we decided to continue.",
+            "exampleSpanish": "No obstante, decidimos continuar.",
+            "pronunciation": "/ne-ver-de-LÉS/",
+            "type": "contrast"
+        },
+        {
+            "english": "Nonetheless",
+            "spanish": "Aun así",
+            "exampleEnglish": "Nonetheless, the team remained optimistic.",
+            "exampleSpanish": "Aun así, el equipo se mantuvo optimista.",
+            "pronunciation": "/non-de-LÉS/",
+            "type": "contrast"
+        },
+        {
+            "english": "On the other hand",
+            "spanish": "Por otro lado",
+            "exampleEnglish": "On the other hand, hiring more staff would increase costs.",
+            "exampleSpanish": "Por otro lado, contratar más personal aumentaría los costos.",
+            "pronunciation": "/on di Á-der jand/",
+            "type": "contrast"
+        },
+        {
+            "english": "Instead",
+            "spanish": "En cambio",
+            "exampleEnglish": "Instead, we chose a simpler solution.",
+            "exampleSpanish": "En cambio, elegimos una solución más sencilla.",
+            "pronunciation": "/in-STED/",
+            "type": "contrast"
+        },
+        {
+            "english": "Although",
+            "spanish": "Aunque",
+            "exampleEnglish": "Although it was expensive, we bought it.",
+            "exampleSpanish": "Aunque era caro, lo compramos.",
+            "pronunciation": "/ol-DÓU/",
+            "type": "conjunction"
+        },
+        {
+            "english": "Even though",
+            "spanish": "A pesar de que",
+            "exampleEnglish": "Even though it was raining, we went outside.",
+            "exampleSpanish": "A pesar de que llovía, salimos.",
+            "pronunciation": "/Í-ven dóu/",
+            "type": "conjunction"
+        },
+        {
+            "english": "Whereas",
+            "spanish": "Mientras que",
+            "exampleEnglish": "John prefers coffee, whereas Mary likes tea.",
+            "exampleSpanish": "John prefiere café, mientras que Mary prefiere té.",
+            "pronunciation": "/uer-ÁS/",
+            "type": "contrast"
+        },
+        {
+            "english": "Conversely",
+            "spanish": "Por el contrario",
+            "exampleEnglish": "Conversely, demand decreased in rural areas.",
+            "exampleSpanish": "Por el contrario, la demanda disminuyó en las zonas rurales.",
+            "pronunciation": "/con-VÉRS-li/",
+            "type": "contrast"
+        },
+        {
+            "english": "In contrast",
+            "spanish": "En contraste",
+            "exampleEnglish": "In contrast, the second option is cheaper.",
+            "exampleSpanish": "En contraste, la segunda opción es más barata.",
+            "pronunciation": "/in CÓN-trast/",
+            "type": "contrast"
+        },
+        {
+            "english": "Because",
+            "spanish": "Porque",
+            "exampleEnglish": "We stayed inside because it was cold.",
+            "exampleSpanish": "Nos quedamos adentro porque hacía frío.",
+            "pronunciation": "/bi-KÓZ/",
+            "type": "cause"
+        },
+        {
+            "english": "Since",
+            "spanish": "Ya que",
+            "exampleEnglish": "Since everyone agreed, we moved forward.",
+            "exampleSpanish": "Ya que todos estuvieron de acuerdo, avanzamos.",
+            "pronunciation": "/sins/",
+            "type": "cause"
+        },
+        {
+            "english": "As",
+            "spanish": "Puesto que",
+            "exampleEnglish": "As the weather improved, we resumed work.",
+            "exampleSpanish": "Puesto que el clima mejoró, reanudamos el trabajo.",
+            "pronunciation": "/az/",
+            "type": "cause"
+        },
+        {
+            "english": "Therefore",
+            "spanish": "Por lo tanto",
+            "exampleEnglish": "Therefore, we approved the proposal.",
+            "exampleSpanish": "Por lo tanto, aprobamos la propuesta.",
+            "pronunciation": "/DÉR-for/",
+            "type": "result"
+        },
+        {
+            "english": "Thus",
+            "spanish": "Así",
+            "exampleEnglish": "Thus, the experiment was successful.",
+            "exampleSpanish": "Así, el experimento fue exitoso.",
+            "pronunciation": "/das/",
+            "type": "result"
+        },
+        {
+            "english": "Hence",
+            "spanish": "Por consiguiente",
+            "exampleEnglish": "Hence, no further action was required.",
+            "exampleSpanish": "Por consiguiente, no se requirió ninguna otra acción.",
+            "pronunciation": "/jens/",
+            "type": "result"
+        },
+        {
+            "english": "As a result",
+            "spanish": "Como resultado",
+            "exampleEnglish": "As a result, profits increased.",
+            "exampleSpanish": "Como resultado, las ganancias aumentaron.",
+            "pronunciation": "/az a ri-SALT/",
+            "type": "result"
+        },
+        {
+            "english": "Consequently",
+            "spanish": "En consecuencia",
+            "exampleEnglish": "Consequently, production stopped.",
+            "exampleSpanish": "En consecuencia, la producción se detuvo.",
+            "pronunciation": "/KON-si-kuent-li/",
+            "type": "result"
+        },
+        {
+            "english": "For this reason",
+            "spanish": "Por esta razón",
+            "exampleEnglish": "For this reason, we changed the schedule.",
+            "exampleSpanish": "Por esta razón, cambiamos el horario.",
+            "pronunciation": "/for dis RÍ-son/",
+            "type": "result"
+        },
+        {
+            "english": "First",
+            "spanish": "Primero",
+            "exampleEnglish": "First, gather all the materials.",
+            "exampleSpanish": "Primero, reúne todos los materiales.",
+            "pronunciation": "/ferst/",
+            "type": "sequence"
+        },
+        {
+            "english": "Next",
+            "spanish": "Luego",
+            "exampleEnglish": "Next, install the application.",
+            "exampleSpanish": "Luego, instala la aplicación.",
+            "pronunciation": "/nekst/",
+            "type": "sequence"
+        },
+        {
+            "english": "Then",
+            "spanish": "Después",
+            "exampleEnglish": "Then, restart the computer.",
+            "exampleSpanish": "Después, reinicia la computadora.",
+            "pronunciation": "/den/",
+            "type": "sequence"
+        },
+        {
+            "english": "Afterward",
+            "spanish": "Después",
+            "exampleEnglish": "Afterward, send the confirmation email.",
+            "exampleSpanish": "Después, envía el correo de confirmación.",
+            "pronunciation": "/AF-ter-uard/",
+            "type": "time"
+        },
+        {
+            "english": "Meanwhile",
+            "spanish": "Mientras tanto",
+            "exampleEnglish": "Meanwhile, the developers fixed the bugs.",
+            "exampleSpanish": "Mientras tanto, los desarrolladores corrigieron los errores.",
+            "pronunciation": "/MÍN-jü-uail/",
+            "type": "time"
+        },
+        {
+            "english": "Eventually",
+            "spanish": "Finalmente",
+            "exampleEnglish": "Eventually, everyone accepted the plan.",
+            "exampleSpanish": "Finalmente, todos aceptaron el plan.",
+            "pronunciation": "/i-VEN-chu-a-li/",
+            "type": "time"
+        },
+        {
+            "english": "Finally",
+            "spanish": "Finalmente",
+            "exampleEnglish": "Finally, we published the results.",
+            "exampleSpanish": "Finalmente, publicamos los resultados.",
+            "pronunciation": "/FÁI-na-li/",
+            "type": "sequence"
+        },
+        {
+            "english": "At the same time",
+            "spanish": "Al mismo tiempo",
+            "exampleEnglish": "At the same time, costs remained stable.",
+            "exampleSpanish": "Al mismo tiempo, los costos se mantuvieron estables.",
+            "pronunciation": "/at de seim taim/",
+            "type": "time"
+        },
+        {
+            "english": "For example",
+            "spanish": "Por ejemplo",
+            "exampleEnglish": "For example, solar energy is renewable.",
+            "exampleSpanish": "Por ejemplo, la energía solar es renovable.",
+            "pronunciation": "/for ig-ZAM-pol/",
+            "type": "example"
+        },
+        {
+            "english": "For instance",
+            "spanish": "Por ejemplo",
+            "exampleEnglish": "For instance, Python is beginner-friendly.",
+            "exampleSpanish": "Por ejemplo, Python es adecuado para principiantes.",
+            "pronunciation": "/for ÍN-stans/",
+            "type": "example"
+        },
+        {
+            "english": "Such as",
+            "spanish": "Como",
+            "exampleEnglish": "We study languages such as English and French.",
+            "exampleSpanish": "Estudiamos idiomas como inglés y francés.",
+            "pronunciation": "/sach az/",
+            "type": "example"
+        },
+        {
+            "english": "In other words",
+            "spanish": "En otras palabras",
+            "exampleEnglish": "In other words, the project needs more time.",
+            "exampleSpanish": "En otras palabras, el proyecto necesita más tiempo.",
+            "pronunciation": "/in Á-der uerds/",
+            "type": "clarification"
+        },
+        {
+            "english": "That is",
+            "spanish": "Es decir",
+            "exampleEnglish": "That is, we need everyone's approval.",
+            "exampleSpanish": "Es decir, necesitamos la aprobación de todos.",
+            "pronunciation": "/dat iz/",
+            "type": "clarification"
+        },
+        {
+            "english": "To clarify",
+            "spanish": "Para aclarar",
+            "exampleEnglish": "To clarify, the deadline has not changed.",
+            "exampleSpanish": "Para aclarar, la fecha límite no ha cambiado.",
+            "pronunciation": "/tu KLÉ-ri-fai/",
+            "type": "clarification"
+        },
+        {
+            "english": "Indeed",
+            "spanish": "En efecto",
+            "exampleEnglish": "Indeed, the strategy worked well.",
+            "exampleSpanish": "En efecto, la estrategia funcionó bien.",
+            "pronunciation": "/in-DÍD/",
+            "type": "emphasis"
+        },
+        {
+            "english": "In fact",
+            "spanish": "De hecho",
+            "exampleEnglish": "In fact, sales doubled last month.",
+            "exampleSpanish": "De hecho, las ventas se duplicaron el mes pasado.",
+            "pronunciation": "/in fakt/",
+            "type": "emphasis"
+        },
+        {
+            "english": "Above all",
+            "spanish": "Sobre todo",
+            "exampleEnglish": "Above all, stay calm.",
+            "exampleSpanish": "Sobre todo, mantén la calma.",
+            "pronunciation": "/a-BAV ol/",
+            "type": "emphasis"
+        },
+        {
+            "english": "Certainly",
+            "spanish": "Ciertamente",
+            "exampleEnglish": "Certainly, this approach is more efficient.",
+            "exampleSpanish": "Ciertamente, este enfoque es más eficiente.",
+            "pronunciation": "/SÉR-tan-li/",
+            "type": "emphasis"
+        },
+        {
+            "english": "In conclusion",
+            "spanish": "En conclusión",
+            "exampleEnglish": "In conclusion, teamwork leads to better results.",
+            "exampleSpanish": "En conclusión, el trabajo en equipo conduce a mejores resultados.",
+            "pronunciation": "/in con-KLÚ-shon/",
+            "type": "conclusion"
+        },
+        {
+            "english": "To sum up",
+            "spanish": "En resumen",
+            "exampleEnglish": "To sum up, the plan was successful.",
+            "exampleSpanish": "En resumen, el plan fue exitoso.",
+            "pronunciation": "/tu sam ap/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Overall",
+            "spanish": "En general",
+            "exampleEnglish": "Overall, the feedback was positive.",
+            "exampleSpanish": "En general, los comentarios fueron positivos.",
+            "pronunciation": "/ÓU-ver-ol/",
+            "type": "conclusion"
+        },
+        {
+            "english": "In summary",
+            "spanish": "En resumen",
+            "exampleEnglish": "In summary, the objectives were achieved.",
+            "exampleSpanish": "En resumen, se alcanzaron los objetivos.",
+            "pronunciation": "/in SÁ-ma-ri/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Ultimately",
+            "spanish": "En última instancia",
+            "exampleEnglish": "Ultimately, the decision depends on the client.",
+            "exampleSpanish": "En última instancia, la decisión depende del cliente.",
+            "pronunciation": "/ÁL-ti-met-li/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Moreover",
+            "spanish": "Además",
+            "exampleEnglish": "The solution saves time. Moreover, it reduces costs significantly.",
+            "exampleSpanish": "La solución ahorra tiempo. Además, reduce los costos significativamente.",
+            "pronunciation": "/mɔːrˈoʊvər/",
+            "type": "addition"
+        },
+        {
+            "english": "Nevertheless",
+            "spanish": "No obstante",
+            "exampleEnglish": "The budget is tight. Nevertheless, we must complete the project.",
+            "exampleSpanish": "El presupuesto es ajustado. No obstante, debemos completar el proyecto.",
+            "pronunciation": "/ˌnɛvərðəˈlɛs/",
+            "type": "contrast"
+        },
+        {
+            "english": "Consequently",
+            "spanish": "Por consiguiente",
+            "exampleEnglish": "The team worked overtime. Consequently, the deadline was met.",
+            "exampleSpanish": "El equipo trabajó horas extras. Por consiguiente, se cumplió el plazo.",
+            "pronunciation": "/ˈkɑːnsɪkwɛntli/",
+            "type": "cause-effect"
+        },
+        {
+            "english": "Afterwards",
+            "spanish": "Después",
+            "exampleEnglish": "We finished the presentation. Afterwards, we discussed the feedback.",
+            "exampleSpanish": "Terminamos la presentación. Después, discutimos los comentarios.",
+            "pronunciation": "/ˈæftərwərdz/",
+            "type": "time"
+        },
+        {
+            "english": "To summarize",
+            "spanish": "Para resumir",
+            "exampleEnglish": "We covered all key points. To summarize, the strategy is effective.",
+            "exampleSpanish": "Cubrimos todos los puntos clave. Para resumir, la estrategia es efectiva.",
+            "pronunciation": "/tu ˈsʌməraɪz/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Additionally",
+            "spanish": "Adicionalmente",
+            "exampleEnglish": "The software is user-friendly. Additionally, it offers great support.",
+            "exampleSpanish": "El software es fácil de usar. Adicionalmente, ofrece un gran soporte.",
+            "pronunciation": "/əˈdɪʃənəli/",
+            "type": "addition"
+        },
+        {
+            "english": "On the other hand",
+            "spanish": "Por otro lado",
+            "exampleEnglish": "Option A is cheaper. On the other hand, option B is more reliable.",
+            "exampleSpanish": "La opción A es más barata. Por otro lado, la opción B es más confiable.",
+            "pronunciation": "/ɑn ði ˈʌðər hænd/",
+            "type": "contrast"
+        },
+        {
+            "english": "Thus",
+            "spanish": "Así",
+            "exampleEnglish": "Demand is rising. Thus, we need to increase production.",
+            "exampleSpanish": "La demanda está aumentando. Así, necesitamos aumentar la producción.",
+            "pronunciation": "/ðʌs/",
+            "type": "cause-effect"
+        },
+        {
+            "english": "Subsequently",
+            "spanish": "Posteriormente",
+            "exampleEnglish": "The contract was signed. Subsequently, work began immediately.",
+            "exampleSpanish": "El contrato fue firmado. Posteriormente, el trabajo comenzó inmediatamente.",
+            "pronunciation": "/ˈsʌbsɪkwəntli/",
+            "type": "time"
+        },
+        {
+            "english": "Finally",
+            "spanish": "Finalmente",
+            "exampleEnglish": "After months of planning, finally the launch was successful.",
+            "exampleSpanish": "Después de meses de planificación, finalmente el lanzamiento fue exitoso.",
+            "pronunciation": "/ˈfaɪnəli/",
+            "type": "conclusion"
+        },
+        {
+            "english": "In addition",
+            "spanish": "Además de",
+            "exampleEnglish": "We offer training. In addition, ongoing support is provided.",
+            "exampleSpanish": "Ofrecemos capacitación. Además de, se proporciona soporte continuo.",
+            "pronunciation": "/ɪn əˈdɪʃən/",
+            "type": "addition"
+        },
+        {
+            "english": "Although",
+            "spanish": "Aunque",
+            "exampleEnglish": "Although the task was challenging, the team succeeded.",
+            "exampleSpanish": "Aunque la tarea era desafiante, el equipo tuvo éxito.",
+            "pronunciation": "/ɔːlˈðoʊ/",
+            "type": "contrast"
+        },
+        {
+            "english": "Hence",
+            "spanish": "Por lo tanto",
+            "exampleEnglish": "Resources are limited. Hence, prioritization is essential.",
+            "exampleSpanish": "Los recursos son limitados. Por lo tanto, la priorización es esencial.",
+            "pronunciation": "/hɛns/",
+            "type": "cause-effect"
+        },
+        {
+            "english": "Before",
+            "spanish": "Antes",
+            "exampleEnglish": "Review the document before submitting the final version.",
+            "exampleSpanish": "Revisa el documento antes de enviar la versión final.",
+            "pronunciation": "/bɪˈfɔːr/",
+            "type": "time"
+        },
+        {
+            "english": "Overall",
+            "spanish": "En general",
+            "exampleEnglish": "The results are positive. Overall, the initiative was a success.",
+            "exampleSpanish": "Los resultados son positivos. En general, la iniciativa fue un éxito.",
+            "pronunciation": "/ˌoʊvərˈɔːl/",
+            "type": "conclusion"
+        },
+        {
+            "english": "Besides",
+            "spanish": "Además",
+            "exampleEnglish": "The plan is feasible. Besides, it aligns with our goals.",
+            "exampleSpanish": "El plan es factible. Además, se alinea con nuestros objetivos.",
+            "pronunciation": "/bɪˈsaɪdz/",
+            "type": "addition"
+        },
+        {
+            "english": "Yet",
+            "spanish": "Sin embargo",
+            "exampleEnglish": "The market is competitive. Yet, we have a strong advantage.",
+            "exampleSpanish": "El mercado es competitivo. Sin embargo, tenemos una fuerte ventaja.",
+            "pronunciation": "/jɛt/",
+            "type": "contrast"
+        },
+        {
+            "english": "As a result",
+            "spanish": "Como resultado",
+            "exampleEnglish": "We invested in technology. As a result, efficiency improved.",
+            "exampleSpanish": "Invertimos en tecnología. Como resultado, la eficiencia mejoró.",
+            "pronunciation": "/æz ə rɪˈzʌlt/",
+            "type": "cause-effect"
+        },
+        {
+            "english": "During",
+            "spanish": "Durante",
+            "exampleEnglish": "During the workshop, participants shared valuable insights.",
+            "exampleSpanish": "Durante el taller, los participantes compartieron ideas valiosas.",
+            "pronunciation": "/ˈdʊərɪŋ/",
+            "type": "time"
+        },
+        {
+            "english": "To conclude",
+            "spanish": "Para concluir",
+            "exampleEnglish": "To conclude, teamwork is key to our success.",
+            "exampleSpanish": "Para concluir, el trabajo en equipo es clave para nuestro éxito.",
+            "pronunciation": "/tu kənˈkluːd/",
+            "type": "conclusion"
+        }
+    ]
+}

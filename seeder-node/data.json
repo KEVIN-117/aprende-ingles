@@ -1,0 +1,994 @@
+{
+  "verbs": [
+    {
+      "present": "buy",
+      "past": "bought",
+      "participle": "bought",
+      "spanish": "comprar",
+      "pronunciation": "/baɪ/",
+      "isIrregular": true,
+      "exampleEnglish": "I buy tickets for the bus every morning.",
+      "exampleSpanish": "Compro boletos para el autobús todas las mañanas."
+    },
+    {
+      "present": "take",
+      "past": "took",
+      "participle": "taken",
+      "spanish": "tomar / llevar",
+      "pronunciation": "/teɪk/",
+      "isIrregular": true,
+      "exampleEnglish": "I take the subway to work every day.",
+      "exampleSpanish": "Tomo el metro para ir al trabajo todos los días."
+    },
+    {
+      "present": "go",
+      "past": "went",
+      "participle": "gone",
+      "spanish": "ir",
+      "pronunciation": "/ɡoʊ/",
+      "isIrregular": true,
+      "exampleEnglish": "We go to the market with friends on weekends.",
+      "exampleSpanish": "Vamos al mercado con amigos los fines de semana."
+    },
+    {
+      "present": "speak",
+      "past": "spoke",
+      "participle": "spoken",
+      "spanish": "hablar",
+      "pronunciation": "/spiːk/",
+      "isIrregular": true,
+      "exampleEnglish": "I speak with my colleagues during meetings.",
+      "exampleSpanish": "Hablo con mis colegas durante las reuniones."
+    },
+    {
+      "present": "understand",
+      "past": "understood",
+      "participle": "understood",
+      "spanish": "entender",
+      "pronunciation": "/ˌʌndərˈstænd/",
+      "isIrregular": true,
+      "exampleEnglish": "Do you understand the instructions at the store?",
+      "exampleSpanish": "¿Entiendes las instrucciones en la tienda?"
+    },
+    {
+      "present": "pay",
+      "past": "paid",
+      "participle": "paid",
+      "spanish": "pagar",
+      "pronunciation": "/peɪ/",
+      "isIrregular": true,
+      "exampleEnglish": "I pay for my coffee with a credit card.",
+      "exampleSpanish": "Pago mi café con tarjeta de crédito."
+    },
+    {
+      "present": "order",
+      "past": "ordered",
+      "participle": "ordered",
+      "spanish": "pedir",
+      "pronunciation": "/ˈɔːrdər/",
+      "isIrregular": false,
+      "exampleEnglish": "She orders food for delivery after work.",
+      "exampleSpanish": "Ella pide comida para entregar después del trabajo."
+    },
+    {
+      "present": "meet",
+      "past": "met",
+      "participle": "met",
+      "spanish": "encontrar / reunirse",
+      "pronunciation": "/miːt/",
+      "isIrregular": true,
+      "exampleEnglish": "I meet my friends at the park in the evening.",
+      "exampleSpanish": "Me reúno con mis amigos en el parque por la tarde."
+    },
+    {
+      "present": "arrive",
+      "past": "arrived",
+      "participle": "arrived",
+      "spanish": "llegar",
+      "pronunciation": "/əˈraɪv/",
+      "isIrregular": false,
+      "exampleEnglish": "The train arrives at the station on time.",
+      "exampleSpanish": "El tren llega a la estación a tiempo."
+    },
+    {
+      "present": "ask",
+      "past": "asked",
+      "participle": "asked",
+      "spanish": "preguntar",
+      "pronunciation": "/æsk/",
+      "isIrregular": false,
+      "exampleEnglish": "I ask the cashier for help with the price.",
+      "exampleSpanish": "Le pregunto al cajero por ayuda con el precio."
+    },
+    {
+      "present": "help",
+      "past": "helped",
+      "participle": "helped",
+      "spanish": "ayudar",
+      "pronunciation": "/help/",
+      "isIrregular": false,
+      "exampleEnglish": "My coworker helps me with the report at work.",
+      "exampleSpanish": "Mi compañero de trabajo me ayuda con el informe en el trabajo."
+    },
+    {
+      "present": "work",
+      "past": "worked",
+      "participle": "worked",
+      "spanish": "trabajar",
+      "pronunciation": "/wɜːrk/",
+      "isIrregular": false,
+      "exampleEnglish": "I work from home on Fridays.",
+      "exampleSpanish": "Trabajo desde casa los viernes."
+    },
+    {
+      "present": "eat",
+      "past": "ate",
+      "participle": "eaten",
+      "spanish": "comer",
+      "pronunciation": "/iːt/",
+      "isIrregular": true,
+      "exampleEnglish": "We eat lunch together at the cafeteria.",
+      "exampleSpanish": "Comemos el almuerzo juntos en la cafetería."
+    },
+    {
+      "present": "drink",
+      "past": "drank",
+      "participle": "drunk",
+      "spanish": "beber",
+      "pronunciation": "/drɪŋk/",
+      "isIrregular": true,
+      "exampleEnglish": "I drink water while waiting for the bus.",
+      "exampleSpanish": "Bebo agua mientras espero el autobús."
+    },
+    {
+      "present": "call",
+      "past": "called",
+      "participle": "called",
+      "spanish": "llamar",
+      "pronunciation": "/kɔːl/",
+      "isIrregular": false,
+      "exampleEnglish": "I call my family after arriving home.",
+      "exampleSpanish": "Llamo a mi familia después de llegar a casa."
+    },
+    {
+      "present": "travel",
+      "past": "traveled",
+      "participle": "traveled",
+      "spanish": "viajar",
+      "pronunciation": "/ˈtrævəl/",
+      "isIrregular": false,
+      "exampleEnglish": "We travel by train to visit friends.",
+      "exampleSpanish": "Viajamos en tren para visitar amigos."
+    },
+    {
+      "present": "learn",
+      "past": "learned",
+      "participle": "learned",
+      "spanish": "aprender",
+      "pronunciation": "/lɜːrn/",
+      "isIrregular": false,
+      "exampleEnglish": "I learn new words every day at work.",
+      "exampleSpanish": "Aprendo nuevas palabras todos los días en el trabajo."
+    },
+    {
+      "present": "wait",
+      "past": "waited",
+      "participle": "waited",
+      "spanish": "esperar",
+      "pronunciation": "/weɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "I wait for the bus at the station.",
+      "exampleSpanish": "Espero el autobús en la estación."
+    },
+    {
+      "present": "show",
+      "past": "showed",
+      "participle": "shown",
+      "spanish": "mostrar",
+      "pronunciation": "/ʃoʊ/",
+      "isIrregular": true,
+      "exampleEnglish": "Please show me the menu at the restaurant.",
+      "exampleSpanish": "Por favor muéstrame el menú en el restaurante."
+    },
+    {
+      "present": "find",
+      "past": "found",
+      "participle": "found",
+      "spanish": "encontrar",
+      "pronunciation": "/faɪnd/",
+      "isIrregular": true,
+      "exampleEnglish": "I find a good seat on the train.",
+      "exampleSpanish": "Encuentro un buen asiento en el tren."
+    },
+    {
+      "present": "use",
+      "past": "used",
+      "participle": "used",
+      "spanish": "usar",
+      "pronunciation": "/juːz/",
+      "isIrregular": false,
+      "exampleEnglish": "I use my phone to check the bus schedule.",
+      "exampleSpanish": "Uso mi teléfono para verificar el horario del autobús."
+    },
+    {
+      "present": "talk",
+      "past": "talked",
+      "participle": "talked",
+      "spanish": "hablar",
+      "pronunciation": "/tɔːk/",
+      "isIrregular": false,
+      "exampleEnglish": "We talk about our day with friends.",
+      "exampleSpanish": "Hablamos sobre nuestro día con amigos."
+    },
+    {
+      "present": "get",
+      "past": "got",
+      "participle": "gotten",
+      "spanish": "obtener / conseguir",
+      "pronunciation": "/ɡet/",
+      "isIrregular": true,
+      "exampleEnglish": "I get off the bus at the next stop.",
+      "exampleSpanish": "Me bajo del autobús en la próxima parada."
+    },
+    {
+      "present": "come",
+      "past": "came",
+      "participle": "come",
+      "spanish": "venir",
+      "pronunciation": "/kʌm/",
+      "isIrregular": true,
+      "exampleEnglish": "My friends come to my house for dinner.",
+      "exampleSpanish": "Mis amigos vienen a mi casa para cenar."
+    },
+    {
+      "present": "borrow",
+      "past": "borrowed",
+      "participle": "borrowed",
+      "spanish": "pedir prestado",
+      "pronunciation": "/ˈbɑːroʊ/",
+      "isIrregular": false,
+      "exampleEnglish": "I borrow a book from my friend at the library.",
+      "exampleSpanish": "Pido prestado un libro a mi amigo en la biblioteca."
+    },
+    {
+      "present": "lend",
+      "past": "lent",
+      "participle": "lent",
+      "spanish": "prestar",
+      "pronunciation": "/lend/",
+      "isIrregular": true,
+      "exampleEnglish": "Can you lend me some money for the ticket?",
+      "exampleSpanish": "¿Puedes prestarme algo de dinero para el boleto?"
+    },
+    {
+      "present": "suggest",
+      "past": "suggested",
+      "participle": "suggested",
+      "spanish": "sugerir",
+      "pronunciation": "/səˈdʒest/",
+      "isIrregular": false,
+      "exampleEnglish": "I suggest taking the earlier bus to avoid traffic.",
+      "exampleSpanish": "Sugiero tomar el autobús más temprano para evitar el tráfico."
+    },
+    {
+      "present": "recommend",
+      "past": "recommended",
+      "participle": "recommended",
+      "spanish": "recomendar",
+      "pronunciation": "/ˌrekəˈmend/",
+      "isIrregular": false,
+      "exampleEnglish": "The waiter recommends the special dish of the day.",
+      "exampleSpanish": "El mesero recomienda el plato especial del día."
+    },
+    {
+      "present": "negotiate",
+      "past": "negotiated",
+      "participle": "negotiated",
+      "spanish": "negociar",
+      "pronunciation": "/nɪˈɡoʊʃieɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "We negotiate the price when buying souvenirs.",
+      "exampleSpanish": "Negociamos el precio al comprar souvenirs."
+    },
+    {
+      "present": "complain",
+      "past": "complained",
+      "participle": "complained",
+      "spanish": "quejarse",
+      "pronunciation": "/kəmˈpleɪn/",
+      "isIrregular": false,
+      "exampleEnglish": "I complain about the delay at the train station.",
+      "exampleSpanish": "Me quejo del retraso en la estación de tren."
+    },
+    {
+      "present": "apologize",
+      "past": "apologized",
+      "participle": "apologized",
+      "spanish": "disculparse",
+      "pronunciation": "/əˈpɑːlədʒaɪz/",
+      "isIrregular": false,
+      "exampleEnglish": "I apologize for being late to the meeting.",
+      "exampleSpanish": "Me disculpo por llegar tarde a la reunión."
+    },
+    {
+      "present": "discuss",
+      "past": "discussed",
+      "participle": "discussed",
+      "spanish": "discutir / conversar",
+      "pronunciation": "/dɪˈskʌs/",
+      "isIrregular": false,
+      "exampleEnglish": "We discuss plans with colleagues during lunch.",
+      "exampleSpanish": "Discutimos planes con colegas durante el almuerzo."
+    },
+    {
+      "present": "prepare",
+      "past": "prepared",
+      "participle": "prepared",
+      "spanish": "preparar",
+      "pronunciation": "/prɪˈper/",
+      "isIrregular": false,
+      "exampleEnglish": "I prepare my bag before taking public transport.",
+      "exampleSpanish": "Preparo mi mochila antes de tomar el transporte público."
+    },
+    {
+      "present": "review",
+      "past": "reviewed",
+      "participle": "reviewed",
+      "spanish": "revisar",
+      "pronunciation": "/rɪˈvjuː/",
+      "isIrregular": false,
+      "exampleEnglish": "She reviews the receipt after buying groceries.",
+      "exampleSpanish": "Ella revisa el recibo después de comprar comestibles."
+    },
+    {
+      "present": "share",
+      "past": "shared",
+      "participle": "shared",
+      "spanish": "compartir",
+      "pronunciation": "/ʃer/",
+      "isIrregular": false,
+      "exampleEnglish": "We share stories with friends at the cafe.",
+      "exampleSpanish": "Compartimos historias con amigos en el café."
+    },
+    {
+      "present": "argue",
+      "past": "argued",
+      "participle": "argued",
+      "spanish": "discutir",
+      "pronunciation": "/ˈɑːrɡjuː/",
+      "isIrregular": false,
+      "exampleEnglish": "They sometimes argue about the best route home.",
+      "exampleSpanish": "A veces discuten sobre la mejor ruta a casa."
+    },
+    {
+      "present": "cancel",
+      "past": "canceled",
+      "participle": "canceled",
+      "spanish": "cancelar",
+      "pronunciation": "/ˈkænsəl/",
+      "isIrregular": false,
+      "exampleEnglish": "The company cancels the meeting due to traffic.",
+      "exampleSpanish": "La empresa cancela la reunión debido al tráfico."
+    },
+    {
+      "present": "delay",
+      "past": "delayed",
+      "participle": "delayed",
+      "spanish": "retrasar",
+      "pronunciation": "/dɪˈleɪ/",
+      "isIrregular": false,
+      "exampleEnglish": "The flight is delayed, so I wait at the airport.",
+      "exampleSpanish": "El vuelo se retrasa, así que espero en el aeropuerto."
+    },
+    {
+      "present": "reserve",
+      "past": "reserved",
+      "participle": "reserved",
+      "spanish": "reservar",
+      "pronunciation": "/rɪˈzɜːrv/",
+      "isIrregular": false,
+      "exampleEnglish": "I reserve a table for dinner with my colleagues.",
+      "exampleSpanish": "Reservo una mesa para cenar con mis colegas."
+    },
+    {
+      "present": "exchange",
+      "past": "exchanged",
+      "participle": "exchanged",
+      "spanish": "cambiar / intercambiar",
+      "pronunciation": "/ɪksˈtʃeɪndʒ/",
+      "isIrregular": false,
+      "exampleEnglish": "I exchange the item I bought at the store.",
+      "exampleSpanish": "Cambio el artículo que compré en la tienda."
+    },
+    {
+      "present": "remind",
+      "past": "reminded",
+      "participle": "reminded",
+      "spanish": "recordar",
+      "pronunciation": "/rɪˈmaɪnd/",
+      "isIrregular": false,
+      "exampleEnglish": "Please remind me to buy tickets tomorrow.",
+      "exampleSpanish": "Por favor recuérdame comprar boletos mañana."
+    },
+    {
+      "present": "promise",
+      "past": "promised",
+      "participle": "promised",
+      "spanish": "prometer",
+      "pronunciation": "/ˈprɑːmɪs/",
+      "isIrregular": false,
+      "exampleEnglish": "I promise to meet you after work.",
+      "exampleSpanish": "Prometo reunirme contigo después del trabajo."
+    },
+    {
+      "present": "explain",
+      "past": "explained",
+      "participle": "explained",
+      "spanish": "explicar",
+      "pronunciation": "/ɪkˈspleɪn/",
+      "isIrregular": false,
+      "exampleEnglish": "The guide explains the route to the station.",
+      "exampleSpanish": "El guía explica la ruta a la estación."
+    },
+    {
+      "present": "compare",
+      "past": "compared",
+      "participle": "compared",
+      "spanish": "comparar",
+      "pronunciation": "/kəmˈper/",
+      "isIrregular": false,
+      "exampleEnglish": "I compare prices before buying online.",
+      "exampleSpanish": "Comparo precios antes de comprar en línea."
+    },
+    {
+      "present": "mention",
+      "past": "mentioned",
+      "participle": "mentioned",
+      "spanish": "mencionar",
+      "pronunciation": "/ˈmenʃən/",
+      "isIrregular": false,
+      "exampleEnglish": "He mentions the new schedule at the office.",
+      "exampleSpanish": "Él menciona el nuevo horario en la oficina."
+    },
+    {
+      "present": "arrange",
+      "past": "arranged",
+      "participle": "arranged",
+      "spanish": "organizar / arreglar",
+      "pronunciation": "/əˈreɪndʒ/",
+      "isIrregular": false,
+      "exampleEnglish": "I arrange a ride with a colleague after work.",
+      "exampleSpanish": "Organizo un viaje con un colega después del trabajo."
+    },
+    {
+      "present": "troubleshoot",
+      "past": "troubleshooted",
+      "participle": "troubleshooted",
+      "spanish": "solucionar problemas",
+      "pronunciation": "/ˈtrʌbəlˌʃuːt/",
+      "isIrregular": false,
+      "exampleEnglish": "I troubleshoot the printer issue at the office.",
+      "exampleSpanish": "Soluciono el problema de la impresora en la oficina."
+    },
+    {
+      "present": "prioritize",
+      "past": "prioritized",
+      "participle": "prioritized",
+      "spanish": "priorizar",
+      "pronunciation": "/praɪˈɔːrɪtaɪz/",
+      "isIrregular": false,
+      "exampleEnglish": "We prioritize urgent tasks before leaving work.",
+      "exampleSpanish": "Priorizamos las tareas urgentes antes de salir del trabajo."
+    },
+    {
+      "present": "delegate",
+      "past": "delegated",
+      "participle": "delegated",
+      "spanish": "delegar",
+      "pronunciation": "/ˈdelɪɡeɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "My boss delegates responsibilities to the team.",
+      "exampleSpanish": "Mi jefe delega responsabilidades al equipo."
+    },
+    {
+      "present": "facilitate",
+      "past": "facilitated",
+      "participle": "facilitated",
+      "spanish": "facilitar",
+      "pronunciation": "/fəˈsɪlɪteɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "She facilitates the meeting with suppliers.",
+      "exampleSpanish": "Ella facilita la reunión con proveedores."
+    },
+    {
+      "present": "escalate",
+      "past": "escalated",
+      "participle": "escalated",
+      "spanish": "escalar",
+      "pronunciation": "/ˈeskəleɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "I escalate the complaint to customer service.",
+      "exampleSpanish": "Escalo la queja al servicio al cliente."
+    },
+    {
+      "present": "optimize",
+      "past": "optimized",
+      "participle": "optimized",
+      "spanish": "optimizar",
+      "pronunciation": "/ˈɑːptɪmaɪz/",
+      "isIrregular": false,
+      "exampleEnglish": "We optimize our route to save time on transport.",
+      "exampleSpanish": "Optimizamos nuestra ruta para ahorrar tiempo en el transporte."
+    },
+    {
+      "present": "brainstorm",
+      "past": "brainstormed",
+      "participle": "brainstormed",
+      "spanish": "generar ideas",
+      "pronunciation": "/ˈbreɪnstɔːrm/",
+      "isIrregular": false,
+      "exampleEnglish": "The team brainstorms solutions during the workshop.",
+      "exampleSpanish": "El equipo genera ideas durante el taller."
+    },
+    {
+      "present": "invoice",
+      "past": "invoiced",
+      "participle": "invoiced",
+      "spanish": "facturar",
+      "pronunciation": "/ˈɪnvɔɪs/",
+      "isIrregular": false,
+      "exampleEnglish": "The store invoices me for the purchased items.",
+      "exampleSpanish": "La tienda me factura por los artículos comprados."
+    },
+    {
+      "present": "audit",
+      "past": "audited",
+      "participle": "audited",
+      "spanish": "auditar",
+      "pronunciation": "/ˈɔːdɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "They audit the expenses at the end of the month.",
+      "exampleSpanish": "Auditan los gastos al final del mes."
+    },
+    {
+      "present": "mitigate",
+      "past": "mitigated",
+      "participle": "mitigated",
+      "spanish": "mitigar",
+      "pronunciation": "/ˈmɪtɪɡeɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "We mitigate risks when planning a business trip.",
+      "exampleSpanish": "Mitigamos riesgos al planificar un viaje de negocios."
+    },
+    {
+      "present": "collaborate",
+      "past": "collaborated",
+      "participle": "collaborated",
+      "spanish": "colaborar",
+      "pronunciation": "/kəˈlæbəreɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "I collaborate with partners on important projects.",
+      "exampleSpanish": "Colaboro con socios en proyectos importantes."
+    },
+    {
+      "present": "streamline",
+      "past": "streamlined",
+      "participle": "streamlined",
+      "spanish": "optimizar / simplificar",
+      "pronunciation": "/ˈstriːmlaɪn/",
+      "isIrregular": false,
+      "exampleEnglish": "The company streamlines the buying process.",
+      "exampleSpanish": "La empresa simplifica el proceso de compra."
+    },
+    {
+      "present": "verify",
+      "past": "verified",
+      "participle": "verified",
+      "spanish": "verificar",
+      "pronunciation": "/ˈverɪfaɪ/",
+      "isIrregular": false,
+      "exampleEnglish": "Please verify the ticket before boarding.",
+      "exampleSpanish": "Por favor verifica el boleto antes de abordar."
+    },
+    {
+      "present": "amend",
+      "past": "amended",
+      "participle": "amended",
+      "spanish": "modificar / enmendar",
+      "pronunciation": "/əˈmend/",
+      "isIrregular": false,
+      "exampleEnglish": "I amend the contract details at work.",
+      "exampleSpanish": "Modifico los detalles del contrato en el trabajo."
+    },
+    {
+      "present": "coordinate",
+      "past": "coordinated",
+      "participle": "coordinated",
+      "spanish": "coordinar",
+      "pronunciation": "/koʊˈɔːrdɪneɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "She coordinates the schedule for the team meeting.",
+      "exampleSpanish": "Ella coordina el horario para la reunión del equipo."
+    },
+    {
+      "present": "evaluate",
+      "past": "evaluated",
+      "participle": "evaluated",
+      "spanish": "evaluar",
+      "pronunciation": "/ɪˈvæljueɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "We evaluate options before choosing a service.",
+      "exampleSpanish": "Evaluamos opciones antes de elegir un servicio."
+    },
+    {
+      "present": "implement",
+      "past": "implemented",
+      "participle": "implemented",
+      "spanish": "implementar",
+      "pronunciation": "/ˈɪmpləment/",
+      "isIrregular": false,
+      "exampleEnglish": "The manager implements new procedures at work.",
+      "exampleSpanish": "El gerente implementa nuevos procedimientos en el trabajo."
+    },
+    {
+      "present": "assess",
+      "past": "assessed",
+      "participle": "assessed",
+      "spanish": "evaluar / valorar",
+      "pronunciation": "/əˈses/",
+      "isIrregular": false,
+      "exampleEnglish": "I assess the quality of the product I buy.",
+      "exampleSpanish": "Evalúo la calidad del producto que compro."
+    },
+    {
+      "present": "negotiate",
+      "past": "negotiated",
+      "participle": "negotiated",
+      "spanish": "negociar",
+      "pronunciation": "/nɪˈɡoʊʃieɪt/",
+      "isIrregular": false,
+      "exampleEnglish": "He negotiates better terms with the vendor.",
+      "exampleSpanish": "Él negocia mejores condiciones con el proveedor."
+    },
+    {
+      "present": "document",
+      "past": "documented",
+      "participle": "documented",
+      "spanish": "documentar",
+      "pronunciation": "/ˈdɑːkjument/",
+      "isIrregular": false,
+      "exampleEnglish": "We document every expense during the trip.",
+      "exampleSpanish": "Documentamos cada gasto durante el viaje."
+    },
+    {
+      "present": "arise",
+      "past": "arose",
+      "participle": "arisen",
+      "spanish": "surgir / surgir",
+      "pronunciation": "/əˈraɪz/",
+      "isIrregular": true,
+      "exampleEnglish": "Problems arise when the payment is delayed.",
+      "exampleSpanish": "Los problemas surgen cuando se retrasa el pago."
+    },
+    {
+      "present": "foresee",
+      "past": "foresaw",
+      "participle": "foreseen",
+      "spanish": "prever",
+      "pronunciation": "/fɔːrˈsiː/",
+      "isIrregular": true,
+      "exampleEnglish": "I foresee traffic issues on my way to work.",
+      "exampleSpanish": "Preveo problemas de tráfico en mi camino al trabajo."
+    },
+    {
+      "present": "mislead",
+      "past": "misled",
+      "participle": "misled",
+      "spanish": "engañar / inducir a error",
+      "pronunciation": "/ˌmɪsˈliːd/",
+      "isIrregular": true,
+      "exampleEnglish": "The unclear sign misled me at the station.",
+      "exampleSpanish": "El letrero poco claro me indujo a error en la estación."
+    },
+    {
+      "present": "overcome",
+      "past": "overcame",
+      "participle": "overcome",
+      "spanish": "superar",
+      "pronunciation": "/ˌoʊvərˈkʌm/",
+      "isIrregular": true,
+      "exampleEnglish": "We overcome difficulties when traveling abroad.",
+      "exampleSpanish": "Superamos las dificultades cuando viajamos al extranjero."
+    },
+    {
+      "present": "withhold",
+      "past": "withheld",
+      "participle": "withheld",
+      "spanish": "retener / no revelar",
+      "pronunciation": "/wɪðˈhoʊld/",
+      "isIrregular": true,
+      "exampleEnglish": "The company may withhold information about delays.",
+      "exampleSpanish": "La empresa puede retener información sobre retrasos."
+    },
+    {
+      "present": "withdraw",
+      "past": "withdrew",
+      "participle": "withdrawn",
+      "spanish": "retirar",
+      "pronunciation": "/wɪðˈdrɔː/",
+      "isIrregular": true,
+      "exampleEnglish": "I withdraw cash from the ATM before shopping.",
+      "exampleSpanish": "Retiro efectivo del cajero antes de comprar."
+    },
+    {
+      "present": "strive",
+      "past": "strove",
+      "participle": "striven",
+      "spanish": "esforzarse",
+      "pronunciation": "/straɪv/",
+      "isIrregular": true,
+      "exampleEnglish": "We strive to arrive on time for meetings.",
+      "exampleSpanish": "Nos esforzamos por llegar a tiempo a las reuniones."
+    },
+    {
+      "present": "forgive",
+      "past": "forgave",
+      "participle": "forgiven",
+      "spanish": "perdonar",
+      "pronunciation": "/fərˈɡɪv/",
+      "isIrregular": true,
+      "exampleEnglish": "I forgive my friend for being late again.",
+      "exampleSpanish": "Perdono a mi amigo por llegar tarde otra vez."
+    },
+    {
+      "present": "forbid",
+      "past": "forbade",
+      "participle": "forbidden",
+      "spanish": "prohibir",
+      "pronunciation": "/fərˈbɪd/",
+      "isIrregular": true,
+      "exampleEnglish": "The rules forbid smoking on public transport.",
+      "exampleSpanish": "Las reglas prohíben fumar en el transporte público."
+    },
+    {
+      "present": "seek",
+      "past": "sought",
+      "participle": "sought",
+      "spanish": "buscar",
+      "pronunciation": "/siːk/",
+      "isIrregular": true,
+      "exampleEnglish": "I seek advice from colleagues at work.",
+      "exampleSpanish": "Busco consejo de mis colegas en el trabajo."
+    },
+    {
+      "present": "shed",
+      "past": "shed",
+      "participle": "shed",
+      "spanish": "deshacerse de / derramar",
+      "pronunciation": "/ʃed/",
+      "isIrregular": true,
+      "exampleEnglish": "The store sheds old stock during sales.",
+      "exampleSpanish": "La tienda se deshace de inventario viejo durante las rebajas."
+    },
+    {
+      "present": "cling",
+      "past": "clung",
+      "participle": "clung",
+      "spanish": "aferrarse",
+      "pronunciation": "/klɪŋ/",
+      "isIrregular": true,
+      "exampleEnglish": "Some people cling to old habits at work.",
+      "exampleSpanish": "Algunas personas se aferran a viejos hábitos en el trabajo."
+    },
+    {
+      "present": "creep",
+      "past": "crept",
+      "participle": "crept",
+      "spanish": "arrastrarse / avanzar lentamente",
+      "pronunciation": "/kriːp/",
+      "isIrregular": true,
+      "exampleEnglish": "Traffic creeps along during rush hour.",
+      "exampleSpanish": "El tráfico avanza lentamente durante la hora pico."
+    },
+    {
+      "present": "fling",
+      "past": "flung",
+      "participle": "flung",
+      "spanish": "lanzar / arrojar",
+      "pronunciation": "/flɪŋ/",
+      "isIrregular": true,
+      "exampleEnglish": "He flings his bag onto the seat on the bus.",
+      "exampleSpanish": "Él arroja su mochila en el asiento del autobús."
+    },
+    {
+      "present": "grind",
+      "past": "ground",
+      "participle": "ground",
+      "spanish": "moler / triturar",
+      "pronunciation": "/ɡraɪnd/",
+      "isIrregular": true,
+      "exampleEnglish": "I grind coffee beans every morning.",
+      "exampleSpanish": "Muelo granos de café todas las mañanas."
+    },
+    {
+      "present": "kneel",
+      "past": "knelt",
+      "participle": "knelt",
+      "spanish": "arrodillarse",
+      "pronunciation": "/niːl/",
+      "isIrregular": true,
+      "exampleEnglish": "She kneels to tie her shoes before leaving.",
+      "exampleSpanish": "Ella se arrodilla para atarse los zapatos antes de salir."
+    },
+    {
+      "present": "slay",
+      "past": "slew",
+      "participle": "slain",
+      "spanish": "matar / eliminar",
+      "pronunciation": "/sleɪ/",
+      "isIrregular": true,
+      "exampleEnglish": "The hero slays the dragon in the story we read.",
+      "exampleSpanish": "El héroe mata al dragón en la historia que leímos."
+    },
+    {
+      "present": "shrink",
+      "past": "shrank",
+      "participle": "shrunk",
+      "spanish": "encoger",
+      "pronunciation": "/ʃrɪŋk/",
+      "isIrregular": true,
+      "exampleEnglish": "Prices sometimes shrink during promotions.",
+      "exampleSpanish": "Los precios a veces se encogen durante las promociones."
+    },
+    {
+      "present": "sting",
+      "past": "stung",
+      "participle": "stung",
+      "spanish": "picar / doler",
+      "pronunciation": "/stɪŋ/",
+      "isIrregular": true,
+      "exampleEnglish": "The high price stings when buying daily items.",
+      "exampleSpanish": "El alto precio duele al comprar artículos diarios."
+    },
+    {
+      "present": "stride",
+      "past": "strode",
+      "participle": "stridden",
+      "spanish": "caminar a zancadas",
+      "pronunciation": "/straɪd/",
+      "isIrregular": true,
+      "exampleEnglish": "He strides confidently into the office.",
+      "exampleSpanish": "Él camina a zancadas con confianza hacia la oficina."
+    },
+    {
+      "present": "thrive",
+      "past": "throve",
+      "participle": "thriven",
+      "spanish": "prosperar",
+      "pronunciation": "/θraɪv/",
+      "isIrregular": true,
+      "exampleEnglish": "Small businesses thrive in this neighborhood.",
+      "exampleSpanish": "Los pequeños negocios prosperan en este vecindario."
+    },
+    {
+      "present": "weave",
+      "past": "wove",
+      "participle": "woven",
+      "spanish": "tejer / entretejer",
+      "pronunciation": "/wiːv/",
+      "isIrregular": true,
+      "exampleEnglish": "She weaves through the crowd at the market.",
+      "exampleSpanish": "Ella se entreteje entre la multitud en el mercado."
+    },
+    {
+      "present": "can",
+      "past": "could",
+      "participle": "been able",
+      "spanish": "poder",
+      "pronunciation": "/kæn/",
+      "isIrregular": true,
+      "exampleEnglish": "I can take the bus to work every day.",
+      "exampleSpanish": "Puedo tomar el autobús al trabajo todos los días."
+    },
+    {
+      "present": "could",
+      "past": "could",
+      "participle": "been able",
+      "spanish": "podría",
+      "pronunciation": "/kʊd/",
+      "isIrregular": true,
+      "exampleEnglish": "I could buy the tickets online instead.",
+      "exampleSpanish": "Podría comprar los boletos en línea en su lugar."
+    },
+    {
+      "present": "may",
+      "past": "might",
+      "participle": "been allowed",
+      "spanish": "poder / tal vez",
+      "pronunciation": "/meɪ/",
+      "isIrregular": true,
+      "exampleEnglish": "You may pay with card at the store.",
+      "exampleSpanish": "Puedes pagar con tarjeta en la tienda."
+    },
+    {
+      "present": "might",
+      "past": "might",
+      "participle": "been possible",
+      "spanish": "podría / tal vez",
+      "pronunciation": "/maɪt/",
+      "isIrregular": true,
+      "exampleEnglish": "It might rain while waiting for the train.",
+      "exampleSpanish": "Podría llover mientras esperas el tren."
+    },
+    {
+      "present": "must",
+      "past": "had to",
+      "participle": "had to",
+      "spanish": "deber / tener que",
+      "pronunciation": "/mʌst/",
+      "isIrregular": true,
+      "exampleEnglish": "I must arrive on time for the meeting.",
+      "exampleSpanish": "Debo llegar a tiempo a la reunión."
+    },
+    {
+      "present": "should",
+      "past": "should have",
+      "participle": "should have",
+      "spanish": "debería",
+      "pronunciation": "/ʃʊd/",
+      "isIrregular": true,
+      "exampleEnglish": "You should speak with your friend about it.",
+      "exampleSpanish": "Deberías hablar con tu amigo sobre eso."
+    },
+    {
+      "present": "would",
+      "past": "would",
+      "participle": "would have",
+      "spanish": "haría / solía",
+      "pronunciation": "/wʊd/",
+      "isIrregular": true,
+      "exampleEnglish": "I would take the subway if it were faster.",
+      "exampleSpanish": "Tomaría el metro si fuera más rápido."
+    },
+    {
+      "present": "will",
+      "past": "would",
+      "participle": "will have",
+      "spanish": "irá / va a",
+      "pronunciation": "/wɪl/",
+      "isIrregular": true,
+      "exampleEnglish": "I will meet you at the cafe after work.",
+      "exampleSpanish": "Te veré en el café después del trabajo."
+    },
+    {
+      "present": "shall",
+      "past": "should",
+      "participle": "shall have",
+      "spanish": "deberemos / vamos a",
+      "pronunciation": "/ʃæl/",
+      "isIrregular": true,
+      "exampleEnglish": "We shall discuss this at tomorrow's meeting.",
+      "exampleSpanish": "Discutiremos esto en la reunión de mañana."
+    },
+    {
+      "present": "need",
+      "past": "needed",
+      "participle": "needed",
+      "spanish": "necesitar",
+      "pronunciation": "/niːd/",
+      "isIrregular": false,
+      "exampleEnglish": "I need to call my family tonight.",
+      "exampleSpanish": "Necesito llamar a mi familia esta noche."
+    },
+    {
+      "present": "dare",
+      "past": "dared",
+      "participle": "dared",
+      "spanish": "atreverse",
+      "pronunciation": "/der/",
+      "isIrregular": false,
+      "exampleEnglish": "I dare to ask my boss for a raise.",
+      "exampleSpanish": "Me atrevo a pedirle un aumento a mi jefe."
+    }
+  ]
+}
