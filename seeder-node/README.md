@@ -1,151 +1,65 @@
-# Express API with TypeScript
+# Firebase Seeder para Aprende Inglés
 
-A basic REST API built with Express.js and TypeScript, configured with ESLint, Prettier, and Husky to maintain code quality.
+Este proyecto es un script basado en Node.js y TypeScript (apoyado en `firebase-admin`) diseñado para poblar (seed) y migrar la base de datos de **Firestore** de la aplicación móvil de aprendizaje de inglés.
 
-## 🚀 Features
+## 🚀 Características Principales
+- **TypeScript**: Tipado estático y moderno para mantener el código estructurado.
+- **Firebase Admin SDK**: Interactúa con la base de datos de Firebase con privilegios de administrador.
+- **Scripts de Sembrado y Migración**: Contiene lógica para importar estructuras iniciales (como listas de palabras, lecciones y conectores).
+- **Lectura desde JSON**: Extrae los datos desde archivos estáticos (`data.json`, `linking_words.json`) e inyecta la información de forma automatizada en las colecciones.
 
-- **Express.js** - Fast and minimalist web framework
-- **TypeScript** - Static typing for JavaScript
-- **ESLint** - Static code analysis to identify problems
-- **Prettier** - Automatic code formatter
-- **Husky** - Git hooks to automate tasks before commits
-- **Nodemon** - Automatic reload during development
+## 🏗️ Arquitectura del Proyecto
 
-## 📦 Installation
+El proyecto está diseñado de forma minimalista como una herramienta de línea de comandos (scripts):
 
-```bash
-npm install
-```
-
-## 🛠️ Available Scripts
-
-```bash
-# Development - Starts the server with automatic reload
-npm run dev
-
-# Build - Compiles TypeScript to JavaScript
-npm run build
-
-# Production - Runs the compiled version
-npm start
-
-# Linting - Analyzes code for problems
-npm run lint
-
-# Linting with automatic fixes
-npm run lint:fix
-
-# Format - Applies consistent code formatting
-npm run format
-```
-
-## 🚀 Usage
-
-### Development
-
-```bash
-npm run dev
-```
-
-The server will run at `http://localhost:3001`
-
-### Production
-
-```bash
-npm run build
-npm start
-```
-
-## 📁 Project Structure
-
-```
-hex/
+```text
+seeder-node/
 ├── src/
-│   └── index.ts          # Main entry point
-├── dist/                 # Compiled files (generated)
-├── .husky/              # Git hooks
-├── .gitignore           # Files ignored by Git
-├── .npmrc               # Local npm configuration
-├── .prettierrc          # Prettier configuration
-├── .eslintrc.js         # ESLint configuration
-├── nodemon.json         # Nodemon configuration
-├── package.json         # Dependencies and scripts
-├── tsconfig.json        # TypeScript configuration
-└── README.md            # This file
+│   ├── seed.ts            # Lógica principal de sembrado (poblado inicial de datos).
+│   └── migrate.ts         # Lógica para realizar migraciones o actualizaciones masivas en las colecciones.
+├── data.json              # Datos base en formato JSON.
+├── linking_words.json     # Diccionario y datos específicos (ej. conectores/palabras de enlace).
+├── firebase-key.json      # Llave de la cuenta de servicio de Firebase (IGNORADO EN GIT).
+├── .env                   # Variables de entorno (IGNORADO EN GIT).
+├── .env.example           # Plantilla para las variables de entorno.
+├── package.json           # Dependencias y scripts npm.
+└── tsconfig.json          # Configuración de compilación para TypeScript.
 ```
 
-## 🔧 Available Endpoints
+## 🛠️ Especificaciones Técnicas
+- **Entorno**: Node.js (`@types/node` >= 20.x)
+- **Lenguaje**: TypeScript (`ts-node` y `typescript` para ejecución/compilación)
+- **Manejo de entorno**: `dotenv` para cargar variables confidenciales.
+- **Base de Datos**: Google Cloud Firestore (vía `firebase-admin` 12.x).
 
-### GET /
+## 📦 Instalación y Configuración
 
-Basic test endpoint
+1. Asegúrate de tener Node.js instalado (se recomienda v18 o superior).
+2. Sitúate en la carpeta `seeder-node` y ejecuta:
+   ```bash
+   npm install
+   ```
+3. **Configuración de credenciales de Firebase:**
+   - Ve a la Consola de Firebase -> Configuración del proyecto -> Cuentas de servicio.
+   - Genera una nueva clave privada.
+   - Renombra el archivo descargado a `firebase-key.json` y colócalo en la raíz de `seeder-node/`.
+4. **Configura tus variables de entorno:**
+   - Copia o renombra `.env.example` a `.env` y ajusta los valores que requiera el proyecto.
 
-```json
-{
-  "message": "API is working correctly! 🚀",
-  "timestamp": "2024-01-01T00:00:00.000Z"
-}
+## 🚀 Uso y Scripts Disponibles
+
+### Sembrado de Datos Iniciales (Seed)
+Para poblar Firestore con los datos iniciales utilizando `src/seed.ts` (esto usa `ts-node` para ejecutar en tiempo real):
+```bash
+npm run seed
 ```
 
-### GET /health
-
-Server health check
-
-```json
-{
-  "status": "OK",
-  "uptime": 123.456
-}
+### Compilar a JavaScript
+Si necesitas generar una versión de producción pre-compilada en la carpeta `dist/`:
+```bash
+npm run build
 ```
 
-## 🛡️ Git Hooks
-
-This project uses Husky to automatically run:
-
-- **pre-commit**: Runs lint-staged which applies ESLint and Prettier to modified files
-
-## 📝 Configuration
-
-### ESLint
-
-- Configured for TypeScript
-- Strict rules enabled
-- Prettier integration
-
-### Prettier
-
-- Semicolons required
-- Single quotes
-- Line width: 80 characters
-- Tabs: 2 spaces
-
-### TypeScript
-
-- Target: ES2020
-- Strict mode enabled
-- Source maps enabled
-- Type declarations generated
-
-## 🤝 Contributing
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is under the ISC License.
-
-## How it works the configuration
-
-api-leetcode
-| config
-  | default.json  # Default Base configuration
-  | custom-environment-variables.json
-  | test.json # Test environment
-
-The configuration files are managed using the `config` package. Each file corresponds to a specific environment:
-## how decide the environment
-the library config automatically detects the environment based on the `NODE_ENV` environment variable. If `NODE_ENV` is not set, it defaults to `default.json`.
+## ⚠️ Advertencias
+- El archivo **`firebase-key.json`** y el **`.env`** son confidenciales. Por seguridad, el `.gitignore` ya está configurado para evitar subirlos al repositorio.
+- Los scripts pueden **sobrescribir** datos. Verifica que estás apuntando al proyecto correcto de Firebase antes de ejecutarlos.
