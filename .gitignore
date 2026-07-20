@@ -1,18 +1,59 @@
-*.iml
-.gradle
-.kotlin
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.aapt
+*.app
+*.i386
+*.pex
+*.so
+
+# NDK
+obj/
+
+# Gradle files
+.gradle/
+build/
 /build
-/captures
-.externalNativeBuild
-.cxx
+*/build/
+/captures/
+
+# Kotlin
+.kotlin/
+
+# IDE files (IntelliJ / Android Studio)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local configuration file (sdk path, etc)
 local.properties
-.env
+
+# Log Files
+*.log
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Keystore files (WARNING: Never commit your production keystore!)
+*.jks
+*.keystore
 debug.keystore
+
+# Google Services (e.g. APIs REST)
+google-services.json
+
+# Environment variables
+.env
+.env.local
+
+# Native builds
+.externalNativeBuild/
+.cxx/

@@ -1,79 +1,105 @@
 <div align="center">
-  <h1>Aprende Inglés - Aplicación Android con IA</h1>
-  <p>Una aplicación móvil nativa para aprender inglés impulsada por <b>Jetpack Compose</b>, <b>Firebase</b> y la <b>Inteligencia Artificial de Gemini</b>.</p>
+  <h1>🌟 Aprende Inglés</h1>
+  <p><b>Aplicación Android Nativa con IA (Gemini) y Firebase</b></p>
+  
+  [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-blue?logo=kotlin)](#)
+  [![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-UI-4285F4?logo=android)](#)
+  [![Firebase](https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase)](#)
+  [![Gemini AI](https://img.shields.io/badge/Gemini-AI-8E75B2?logo=google)](#)
 </div>
 
 ---
 
-## 📱 Descripción del Proyecto
+## 📖 Descripción del Proyecto
 
-Este repositorio contiene el código fuente de "Aprende Inglés", una aplicación móvil moderna de Android diseñada para facilitar el aprendizaje del idioma inglés de forma interactiva y adaptativa, utilizando IA y sincronización en la nube. 
+**Aprende Inglés** es una aplicación móvil moderna desarrollada para Android. Su objetivo principal es facilitar el aprendizaje del idioma inglés de una forma interactiva, dinámica y adaptativa, apoyándose fuertemente en Inteligencia Artificial y sincronización de datos en tiempo real.
 
-El repositorio es un **monorepo** que incluye:
-1. La aplicación Android nativa (`app/`).
-2. Un script en Node.js para el poblado de datos iniciales en la base de datos (`seeder-node/`).
+El proyecto está diseñado bajo un modelo de **Monorepo** que consolida:
+1. **La aplicación Android nativa (`app/`)**: Interfaz, lógica de negocio local y consumo de IA.
+2. **Scripts de Sembrado (`seeder-node/`)**: Herramienta en Node.js/TypeScript encargada de poblar inicialmente la base de datos de Firebase con vocabulario, lecciones y reglas gramaticales.
 
-## 🚀 Tecnologías y Arquitectura (Android)
+---
 
-La aplicación está construida siguiendo las directrices modernas de desarrollo de Android (Modern Android Development - MAD):
+## 🏛️ Arquitectura y Tecnologías
 
-- **Lenguaje:** Kotlin 
+La aplicación sigue las directrices modernas de desarrollo en Android (**MAD - Modern Android Development**), garantizando un código limpio, reactivo y fácil de testear.
+
+### 🧩 Stack Tecnológico
+- **Lenguaje Principal:** Kotlin
 - **Interfaz de Usuario (UI):** Jetpack Compose (Material 3)
-- **Base de Datos Local:** Room Database (Offline-first / caché local)
-- **Backend y Nube:** Firebase (Firestore para base de datos en tiempo real)
-- **Inteligencia Artificial:** Integración de Gemini API vía Firebase AI / Google AI Studio.
-- **Red y Parsing:** Retrofit, OkHttp, Moshi (conversión JSON)
+- **Widgets:** Glance (Para crear App Widgets interactivos usando sintaxis Compose)
 - **Programación Asíncrona:** Kotlin Coroutines & Flows
-- **Widgets:** Glance (Widgets interactivos con sintaxis Compose)
-- **Testing:** JUnit, Espresso, Robolectric y Roborazzi (para pruebas visuales)
+- **Persistencia Local (Offline-first):** Room Database
+- **Backend y Sincronización:** Firebase Firestore (Base de datos en tiempo real) y Firebase App Check (reCAPTCHA)
+- **Inteligencia Artificial:** Gemini API (Integrado vía `firebase-ai`)
+- **Red y Serialización:** Retrofit, OkHttp y Moshi (con KSP para generación de código)
+- **Gestión de Entorno:** Secrets Gradle Plugin (para ocultar claves sensibles vía `.env`)
+- **Testing:** JUnit, Espresso, Robolectric, y Roborazzi (para pruebas visuales/snapshots)
 
-## 🏗️ Estructura del Proyecto
+### 📐 Patrones Arquitectónicos
+La app está orientada a una arquitectura moderna en Android (basada en Unidirectional Data Flow, MVVM / MVI), aislando la capa de presentación, dominio y datos, priorizando la inmutabilidad de estados gracias a Jetpack Compose y Kotlin Flows.
+
+---
+
+## 📂 Estructura del Proyecto
 
 ```text
 aprende-ingles/
-├── app/                  # Módulo principal de la aplicación Android.
-├── seeder-node/          # Scripts en Node.js/TypeScript para poblar datos en Firestore.
-├── build.gradle.kts      # Configuración de compilación a nivel de raíz.
-├── .env                  # Archivo de variables de entorno (claves de IA, etc.).
-└── gradle/               # Wrappers y configuraciones de Gradle.
+├── app/                  # Módulo principal Android (UI, Datos, Dominio).
+├── seeder-node/          # Proyecto Node.js/TS para poblar Firestore.
+├── gradle/               # Configuraciones y wrappers de Gradle.
+├── build.gradle.kts      # Configuración de compilación (nivel de proyecto).
+├── .env                  # Variables de entorno (¡NO INCLUIDO en el repo!).
+└── .env.example          # Plantilla para crear tu archivo .env.
 ```
 
-## 🛠️ Requisitos Previos
+---
 
-- [Android Studio](https://developer.android.com/studio) (Versión recomendada: Ladybug o superior)
-- Java JDK 17 (o superior)
-- Una cuenta de Google Cloud / Firebase para los servicios backend.
-- (Opcional) Node.js v18+ si necesitas poblar/sembrar la base de datos de Firebase.
+## 🚀 Requisitos Previos
+
+Antes de compilar y ejecutar, asegúrate de tener:
+- **Android Studio** (Versión recomendada: Ladybug o superior).
+- **Java JDK 17** (o superior).
+- Una cuenta en **Firebase / Google Cloud** con un proyecto configurado.
+- (Opcional) **Node.js v18+** si requieres correr los scripts de la carpeta `seeder-node`.
+
+---
 
 ## ⚙️ Instalación y Configuración
 
-### 1. Configurar la App de Android
+### 1. Configuración de Android
 
 1. Clona el repositorio y ábrelo en **Android Studio**.
-2. Deja que Gradle sincronice y descargue las dependencias necesarias.
-3. En la raíz del proyecto, copia el archivo `.env.example` y nómbralo **`.env`**.
-4. Añade tus claves de entorno en el archivo `.env`. Probablemente necesites agregar tu API Key de Gemini:
-   ```env
-   GEMINI_API_KEY=tu_api_key_aqui
-   ```
-5. Si vas a utilizar servicios de Firebase, asegúrate de colocar el archivo `google-services.json` correspondiente dentro de la carpeta `app/`.
+2. Sincroniza el proyecto con Gradle.
+3. En la raíz del proyecto, copia el archivo plantilla `.env.example` y renómbralo a **`.env`**.
+4. Edita el archivo **`.env`** con tus claves secretas (Ej: `GEMINI_API_KEY=tu_clave_secreta`).
+5. Descarga el archivo **`google-services.json`** de tu consola de Firebase y colócalo dentro de la carpeta `app/`.
 
-### 2. Poblar la Base de Datos (Opcional / Desarrollo)
+### 2. Sembrado de Base de Datos (Opcional)
 
-Si acabas de crear el entorno de Firebase y necesitas los datos base (lecciones, palabras, conectores), dirígete a la carpeta `seeder-node/` y revisa su propio [README.md](./seeder-node/README.md). En resumen:
+Si es la primera vez que configuras tu entorno y el Firestore está vacío, puedes inyectar los datos semilla (vocabulario básico, lecciones iniciales):
+
 ```bash
 cd seeder-node
 npm install
-# (Configura tu firebase-key.json)
+# (Asegúrate de colocar tu llave de servicio firebase-key.json aquí)
 npm run seed
 ```
+> *Para más información, revisa el [README del seeder](./seeder-node/README.md).*
 
-## ▶️ Ejecución Local
+---
 
-1. Conecta un dispositivo físico Android (con depuración USB activa) o inicia un Emulador desde Android Studio.
-2. Selecciona la configuración de compilación de la app (`app`) y pulsa el botón **Run** (▶) o presiona `Shift + F10`.
+## ▶️ Ejecución
 
-## 🛡️ Notas de Seguridad y Contribución
+1. Conecta un dispositivo físico Android (con depuración por USB habilitada) o inicia el **Android Emulator**.
+2. En Android Studio, selecciona la configuración de ejecución `app`.
+3. Haz clic en el botón de **Run** (▶) o presiona `Shift + F10`.
 
-- **NO SUBIR CLAVES:** El archivo `.env`, `debug.keystore` y el archivo `firebase-key.json` de Node están ignorados en el `.gitignore`. Asegúrate de nunca exponer tus API Keys en commits públicos.
-- **Firma de la App:** La app está configurada para firmarse automáticamente con `debug.keystore` en la variante de Debug. Para entornos de Release (Producción), requiere configuración adicional usando las variables de entorno de tu máquina local (o CI/CD) (mira `build.gradle.kts`).
+---
+
+## 🛡️ Seguridad y Buenas Prácticas
+
+- **Credenciales Sensibles:** Archivos como `.env`, `debug.keystore`, y `firebase-key.json` han sido excluidos en el archivo `.gitignore` configurado previamente. **Nunca los subas al repositorio público.**
+- **Firma de la Aplicación:** 
+  - La variante `debug` utiliza `debug.keystore` local de forma automática.
+  - La variante `release` está configurada para extraer las rutas y contraseñas del Keystore de producción directamente desde las variables de entorno, evitando quemar contraseñas en el código fuente.
